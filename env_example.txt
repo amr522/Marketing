@@ -1,0 +1,30 @@
+# Marketing Automation Environment Variables
+# Copy this file to .env and fill in your actual values
+
+# Anthropic Claude API Key
+ANTHROPIC_API_KEY=your_anthropic_api_key_here
+
+# OpenAI API Key (optional, for additional AI features)
+OPENAI_API_KEY=your_openai_api_key_here
+
+# Marketing Platform API Keys (optional)
+MAILCHIMP_API_KEY=your_mailchimp_api_key_here
+HUBSPOT_API_KEY=your_hubspot_api_key_here
+BUFFER_API_KEY=your_buffer_api_key_here
+
+# Database Configuration (if using)
+DATABASE_URL=postgresql://user:password@localhost/marketing_db
+
+# Email Configuration
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=587
+SMTP_USERNAME=your_email@gmail.com
+SMTP_PASSWORD=your_app_password_here
+
+# Analytics Configuration
+GOOGLE_ANALYTICS_ID=GA_MEASUREMENT_ID
+FACEBOOK_PIXEL_ID=your_pixel_id
+
+# Content Management
+CONTENT_STORAGE_PATH=./content
+ASSETS_STORAGE_PATH=./assets
