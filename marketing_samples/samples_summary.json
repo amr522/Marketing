@@ -1,0 +1,92 @@
+[
+  {
+    "original": "/Users/amroheidak/Marketing/Data/Pics/DSC06799.JPG",
+    "campaign": "Wine Wednesday",
+    "analysis": {
+      "dish_type": "Italian specialty",
+      "visual_elements": [
+        "elegant presentation"
+      ],
+      "marketing_angle": "authentic Italian",
+      "suggested_price": "$18-25"
+    },
+    "outputs": {
+      "main": "marketing_samples/sample_1_wine_wednesday.png",
+      "instagram": "marketing_samples/sample_1_instagram.png",
+      "facebook": "marketing_samples/sample_1_facebook.png",
+      "story": "marketing_samples/sample_1_story.png"
+    }
+  },
+  {
+    "original": "/Users/amroheidak/Marketing/Data/Pics/DSC06720.JPG",
+    "campaign": "Weekend Special",
+    "analysis": {
+      "dish_type": "Italian specialty",
+      "visual_elements": [
+        "elegant presentation"
+      ],
+      "marketing_angle": "authentic Italian",
+      "suggested_price": "$18-25"
+    },
+    "outputs": {
+      "main": "marketing_samples/sample_2_weekend_special.png",
+      "instagram": "marketing_samples/sample_2_instagram.png",
+      "facebook": "marketing_samples/sample_2_facebook.png",
+      "story": "marketing_samples/sample_2_story.png"
+    }
+  },
+  {
+    "original": "/Users/amroheidak/Marketing/Data/Pics/DSC06725.JPG",
+    "campaign": "Family Sunday",
+    "analysis": {
+      "dish_type": "Italian specialty",
+      "visual_elements": [
+        "elegant presentation"
+      ],
+      "marketing_angle": "authentic Italian",
+      "suggested_price": "$18-25"
+    },
+    "outputs": {
+      "main": "marketing_samples/sample_3_family_sunday.png",
+      "instagram": "marketing_samples/sample_3_instagram.png",
+      "facebook": "marketing_samples/sample_3_facebook.png",
+      "story": "marketing_samples/sample_3_story.png"
+    }
+  },
+  {
+    "original": "/Users/amroheidak/Marketing/Data/Pics/DSC06718.JPG",
+    "campaign": "Tuesday Lunch Special",
+    "analysis": {
+      "dish_type": "Italian specialty",
+      "visual_elements": [
+        "elegant presentation"
+      ],
+      "marketing_angle": "authentic Italian",
+      "suggested_price": "$18-25"
+    },
+    "outputs": {
+      "main": "marketing_samples/sample_4_tuesday_lunch_special.png",
+      "instagram": "marketing_samples/sample_4_instagram.png",
+      "facebook": "marketing_samples/sample_4_facebook.png",
+      "story": "marketing_samples/sample_4_story.png"
+    }
+  },
+  {
+    "original": "/Users/amroheidak/Marketing/Data/Pics/DSC06801 (1).JPG",
+    "campaign": "Wine Wednesday",
+    "analysis": {
+      "dish_type": "Italian specialty",
+      "visual_elements": [
+        "elegant presentation"
+      ],
+      "marketing_angle": "authentic Italian",
+      "suggested_price": "$18-25"
+    },
+    "outputs": {
+      "main": "marketing_samples/sample_5_wine_wednesday.png",
+      "instagram": "marketing_samples/sample_5_instagram.png",
+      "facebook": "marketing_samples/sample_5_facebook.png",
+      "story": "marketing_samples/sample_5_story.png"
+    }
+  }
+]

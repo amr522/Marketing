@@ -1,0 +1,27 @@
+{
+  "daily": {
+    "time": "10:00",
+    "segments": [
+      "new_customer"
+    ],
+    "limit": 20
+  },
+  "weekly": {
+    "day": "Tuesday",
+    "time": "11:00",
+    "segments": [
+      "vip",
+      "high_value"
+    ],
+    "limit": 50
+  },
+  "monthly": {
+    "day": 1,
+    "time": "10:00",
+    "segments": [
+      "at_risk",
+      "dormant"
+    ],
+    "limit": 100
+  }
+}

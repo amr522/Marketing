@@ -1,0 +1,28 @@
+# Secrets and environment
+.env
+.claude
+
+# Local data and outputs (contains PII)
+Data/
+unified_customers*.json
+unified_customers*.csv
+all_campaigns_ready.json
+generated_campaigns.json
+ai_generated_campaigns.json
+google_reviews_data.json
+platform_status.json
+test_results.json
+toast_auth_test.json
+
+# Logs and reports
+logs/
+reports/
+automation_errors.log
+
+# OS/editor noise
+.DS_Store
+*.code-workspace
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+

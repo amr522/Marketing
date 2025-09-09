@@ -1,0 +1,55 @@
+{
+  "statistics": {
+    "total": 5332,
+    "with_email": 2612,
+    "with_full_name": 474,
+    "with_first_name": 2,
+    "with_last_name": 0,
+    "no_name": 2136,
+    "subscribed": 2415
+  },
+  "segments": {
+    "VIP": 5,
+    "Loyal": 25,
+    "Regular": 176,
+    "New": 2030,
+    "Occasional": 94,
+    "Dormant": 85
+  },
+  "examples": [
+    {
+      "type": "Full Name",
+      "email": "jlsmith73@gmail.com",
+      "has_name": true,
+      "subject": "Jaime, Your VIP Rewards Inside",
+      "body": "Dear Jaime,\n\nAs one of our most loyal guests with 117 visits, you're invited to our exclusive VIP wine dinner next Thursday. \n\nWe look forward to serving you soon!\n\nWarmly,\nThe 41 Bistro Team",
+      "stats": {
+        "visits": 117,
+        "spent": 1770.8899999999999
+      }
+    },
+    {
+      "type": "First Name Only",
+      "email": "jenniferc218@gmail.com",
+      "has_name": true,
+      "subject": "Welcome to 41 Bistro, Valued Customer!",
+      "body": "Hi Valued Customer,\n\nwe'd love to see you again! Enjoy 15% off your next visit. \n\nWe look forward to serving you soon!\n\nWarmly,\nThe 41 Bistro Team",
+      "stats": {
+        "visits": 0,
+        "spent": 0.0
+      }
+    },
+    {
+      "type": "No Name",
+      "email": "gcholek@aol.com",
+      "has_name": false,
+      "subject": "We Miss You - 20% Off Welcome Back",
+      "body": "Dear Valued Guest,\n\nAs one of our most loyal guests with 22 visits, it's been 212 days since your last visit. Come back for 20% off! \n\nReserve your table today!\n\nThe 41 Bistro Team",
+      "stats": {
+        "visits": 22,
+        "spent": 910.61
+      }
+    }
+  ],
+  "total_subscribed": 2415
+}

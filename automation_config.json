@@ -1,0 +1,41 @@
+{
+  "status": "ready_for_automation",
+  "mode": "development",
+  "customers": {
+    "total": 3386,
+    "subscribed": 3164,
+    "segments": {
+      "lunch": 1163,
+      "dinner": 761,
+      "vip": 16,
+      "wine_lovers": 555,
+      "new": 2764
+    }
+  },
+  "schedule": {
+    "lunch_campaign": {
+      "frequency": "weekly",
+      "day": "tuesday",
+      "time": "10:00",
+      "segment": "lunch_diners"
+    },
+    "dinner_campaign": {
+      "frequency": "monthly",
+      "day": "first_thursday",
+      "time": "16:00",
+      "segment": "dinner_diners"
+    },
+    "vip_campaign": {
+      "frequency": "monthly",
+      "day": "15",
+      "time": "14:00",
+      "segment": "vip"
+    }
+  },
+  "safety": {
+    "development_mode": true,
+    "max_emails_per_week": 1,
+    "require_subscription": true,
+    "budget_limit": 278
+  }
+}

@@ -1,0 +1,83 @@
+[
+  {
+    "original": "/Users/amroheidak/Marketing/Data/Pics/DSC06764.JPG",
+    "analysis": {
+      "dish_type": "Italian Specialty",
+      "dish_name": "Chef's Selection",
+      "ingredients": [
+        "fresh ingredients",
+        "imported items"
+      ],
+      "style": "elegant",
+      "marketing_angle": "authentic Italian experience",
+      "price_range": "$18-28"
+    },
+    "campaign": {
+      "name": "Tuesday Special",
+      "headline": "TRUFFLE TUESDAY",
+      "description": "Fresh Pasta \u2022 Express Lunch \u2022 45 Minutes",
+      "price": "$15 LUNCH",
+      "cta": "Reserve Table"
+    },
+    "outputs": {
+      "main": "professional_samples/pro_tuesday_special_20250825_001102_main.png",
+      "instagram": "professional_samples/pro_tuesday_special_20250825_001102_instagram.png",
+      "facebook": "professional_samples/pro_tuesday_special_20250825_001102_facebook.png",
+      "story": "professional_samples/pro_tuesday_special_20250825_001102_story.png"
+    }
+  },
+  {
+    "original": "/Users/amroheidak/Marketing/Data/Pics/DSC06798.JPG",
+    "analysis": {
+      "dish_type": "Italian Specialty",
+      "dish_name": "Chef's Selection",
+      "ingredients": [
+        "fresh ingredients",
+        "imported items"
+      ],
+      "style": "elegant",
+      "marketing_angle": "authentic Italian experience",
+      "price_range": "$18-28"
+    },
+    "campaign": {
+      "name": "Wine Wednesday",
+      "headline": "WINE & DINE",
+      "description": "Curated Pairings \u2022 Italian Selections",
+      "price": "25% OFF",
+      "cta": "Book Now"
+    },
+    "outputs": {
+      "main": "professional_samples/pro_wine_wednesday_20250825_001109_main.png",
+      "instagram": "professional_samples/pro_wine_wednesday_20250825_001109_instagram.png",
+      "facebook": "professional_samples/pro_wine_wednesday_20250825_001109_facebook.png",
+      "story": "professional_samples/pro_wine_wednesday_20250825_001109_story.png"
+    }
+  },
+  {
+    "original": "/Users/amroheidak/Marketing/Data/Pics/DSC06799.JPG",
+    "analysis": {
+      "dish_type": "Italian Specialty",
+      "dish_name": "Chef's Selection",
+      "ingredients": [
+        "fresh ingredients",
+        "imported items"
+      ],
+      "style": "elegant",
+      "marketing_angle": "authentic Italian experience",
+      "price_range": "$18-28"
+    },
+    "campaign": {
+      "name": "Weekend Dining",
+      "headline": "LIVE MUSIC FRIDAY",
+      "description": "Jazz Ensemble \u2022 Full Menu \u2022 Reservations Open",
+      "price": "BOOK EARLY",
+      "cta": "Reserve Now"
+    },
+    "outputs": {
+      "main": "professional_samples/pro_weekend_dining_20250825_001116_main.png",
+      "instagram": "professional_samples/pro_weekend_dining_20250825_001116_instagram.png",
+      "facebook": "professional_samples/pro_weekend_dining_20250825_001116_facebook.png",
+      "story": "professional_samples/pro_weekend_dining_20250825_001116_story.png"
+    }
+  }
+]

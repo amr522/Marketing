@@ -1,0 +1,32 @@
+
+# 41 Bistro Daily Automation (NO MANUAL INTERVENTION NEEDED)
+
+# 1. Daily customer sync from TOAST (2 AM)
+0 2 * * * cd /Users/amroheidak/Marketing && python automation/daily_sync.py
+
+# 2. Analyze visit patterns and update segments (3 AM)
+0 3 * * * cd /Users/amroheidak/Marketing && python automation/segment_customers.py
+
+# 3. Check for slow periods tomorrow (4 AM)
+0 4 * * * cd /Users/amroheidak/Marketing && python automation/predict_slow_periods.py
+
+# 4. Send lunch emails to lunch segment (9 AM Mon/Wed/Fri)
+0 9 * * 1,3,5 cd /Users/amroheidak/Marketing && python automation/send_lunch_emails.py
+
+# 5. Send dinner emails (10 AM First Tuesday)
+0 10 1-7 * 2 cd /Users/amroheidak/Marketing && python automation/send_dinner_emails.py
+
+# 6. Monitor competitors (Every Sunday 6 AM)
+0 6 * * 0 cd /Users/amroheidak/Marketing && python automation/monitor_competitors.py
+
+# 7. Weather check and trigger (Every 2 hours)
+0 */2 * * * cd /Users/amroheidak/Marketing && python automation/weather_triggers.py
+
+# 8. Inventory sync and campaign adjust (Every hour during business)
+0 11-22 * * * cd /Users/amroheidak/Marketing && python automation/inventory_campaigns.py
+
+# 9. Generate daily report (11 PM)
+0 23 * * * cd /Users/amroheidak/Marketing && python automation/daily_report.py
+
+# 10. Backup database (1 AM)
+0 1 * * * cd /Users/amroheidak/Marketing && ./backup_database.sh

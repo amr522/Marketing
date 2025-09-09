@@ -1,0 +1,15 @@
+{
+  "import_date": "2025-08-24T01:08:03.695003",
+  "total_customers": 1944,
+  "emails_found": 1944,
+  "phones_found": 1497,
+  "total_revenue": 494496.03000000113,
+  "segments": {
+    "vip": 0,
+    "regular": 0,
+    "occasional": 0,
+    "dormant": 0,
+    "new": 0
+  },
+  "source_file": "/Users/amroheidak/Marketing/Data/customers.csv"
+}

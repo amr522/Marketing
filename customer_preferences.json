@@ -1,0 +1,54 @@
+{
+  "generated_at": "2025-08-24T03:48:19.798486",
+  "total_customers": 3386,
+  "segments": {
+    "lunch_diners": 1163,
+    "dinner_diners": 761,
+    "wine_lovers": 555,
+    "family_diners": 10,
+    "business_diners": 684,
+    "special_occasion": 279
+  },
+  "recommendations": [
+    {
+      "segment": "Wine Lovers",
+      "count": 5,
+      "offer": "Wine Dinner with Sommelier - Thursday 7PM",
+      "items": [
+        "New Barolo arrival",
+        "Wine pairing menu",
+        "Private cellar tour"
+      ]
+    },
+    {
+      "segment": "Lunch Diners",
+      "count": 5,
+      "offer": "Business Lunch Special - $15",
+      "items": [
+        "Express menu",
+        "Quick pasta",
+        "Lunch combos"
+      ]
+    },
+    {
+      "segment": "Family Diners",
+      "count": 5,
+      "offer": "Family Sunday Special - Kids Eat Free",
+      "items": [
+        "Family platters",
+        "Kids menu",
+        "Dessert included"
+      ]
+    },
+    {
+      "segment": "Special Occasion",
+      "count": 5,
+      "offer": "Anniversary Package - Champagne & Dessert",
+      "items": [
+        "Private dining",
+        "Custom menu",
+        "Celebration setup"
+      ]
+    }
+  ]
+}
